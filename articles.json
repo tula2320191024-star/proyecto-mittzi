@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Desarrollo de un portal web Informativo Responsivo con Backend Simulado",
+        "resumen": "Explora cómo las redes neuronales están aprendiendo a pensar como humanos.",
+        "imagen": "img/robot.webp"
+    },
+    {
+        "titulo": "Exploración de Marte",
+        "resumen": "Los nuevos rovers buscan señales de vida antigua en el planeta rojo.",
+        "imagen": "img/espacio.webp"
+    },
+    {
+        "titulo": "Bioingeniería Médica",
+        "resumen": "Impresión 3D de órganos: El futuro de los trasplantes ya está aquí.",
+        "imagen": "img/ciencia.webp"
+    }
+]

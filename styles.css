@@ -1,0 +1,68 @@
+/* --- Estilos Generales --- */
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --text: #333;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); line-height: 1.6; scroll-behavior: smooth; }
+
+/* --- Navegación (Flexbox) --- */
+header { background: var(--primary); color: var(--white); position: fixed; width: 100%; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; max-width: 1200px; margin: auto; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: var(--white); text-decoration: none; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: var(--secondary); }
+
+/* Menú hamburguesa (oculto en desktop) */
+.hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; }
+.hamburger span { width: 25px; height: 3px; background: white; }
+
+/* --- Hero Section --- */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/hero-bg.webp');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+.hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+.btn-primary { background: var(--secondary); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+/* --- Artículos (Grid) --- */
+.articles-section { padding: 80px 5%; max-width: 1200px; margin: auto; }
+.section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.card { border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card-content { padding: 20px; }
+
+/* --- Formulario --- */
+.contact-section { background: #f4f7f6; padding: 80px 5%; }
+.form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+.form input { padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; }
+.btn-submit { background: var(--primary); color: white; border: none; padding: 15px; cursor: pointer; border-radius: 5px; font-size: 1.1rem; }
+
+/* --- Footer --- */
+footer { background: var(--primary); color: white; text-align: center; padding: 40px 20px; margin-top: 50px; }
+
+/* --- Responsividad --- */
+@media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .nav-links { display: none; width: 100%; position: absolute; top: 100%; left: 0; background: var(--primary); flex-direction: column; padding: 20px; text-align: center; }
+    .nav-links.active { display: flex; }
+    .hero h1 { font-size: 2.2rem; }
+}
+
+@media (min-width: 1200px) {
+    .grid-container { grid-template-columns: repeat(3, 1fr); }
+}

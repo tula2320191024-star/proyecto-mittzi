@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal de divulgación científica y tecnológica de última generación.">
+    <!-- Etiquetas Open Graph para redes sociales (SEO) -->
+    <meta property="og:title" content="TechFuture | Divulgación de Ciencia">
+    <meta property="og:description" content="Explora los avances que están cambiando el mundo.">
+    <meta property="og:image" content="img/hero-bg.webp">
+    <title>TechFuture | Ciencia y Tecnología</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">TechFuture</div>
+            <!-- Botón hamburguesa para móvil -->
+            <button class="hamburger" id="btn-menu" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#articulos">Artículos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Hero con imagen de fondo -->
+        <section id="inicio" class="hero">
+            <div class="hero-text">
+                <h1>El Mañana, Hoy</h1>
+                <p>Descubre cómo la tecnología y la ciencia están transformando la realidad.</p>
+                <a href="#articulos" class="btn-primary">Explorar Noticias</a>
+            </div>
+        </section>
+
+        <!-- Sección de Artículos (Aquí el JS meterá el contenido) -->
+        <section id="articulos" class="articles-section">
+            <h2 class="section-title">Artículos Destacados</h2>
+            <div class="grid-container" id="grid-articulos">
+                <!-- Los artículos se cargan desde data/articles.json -->
+            </div>
+        </section>
+
+        <!-- Sección de Contacto con Formulario -->
+        <section id="contacto" class="contact-section">
+            <h2 class="section-title">Mantente Informado</h2>
+            <form id="contact-form" class="form">
+                <div class="form-group">
+                    <input type="text" id="Mittzi danahe ramirez valdez" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="correo" placeholder="tula.2320191024@cobaeh.edu.mx" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="telefono" placeholder="7731395010" required>
+                </div>
+                <button type="submit" class="btn-submit">Suscribirme Ahora</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Desarrollo de un portal web  Informatio Responsivo con Backend Simulado </p>
+            <p>Práctica de Desarrollo de Páginas Web</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
